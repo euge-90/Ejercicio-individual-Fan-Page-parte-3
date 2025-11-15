@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Configuración de caracteres para que funcionen las tildes y ñ -->
+    <meta charset="UTF-8">
+    
+    <!-- Hace que la página se vea bien en celulares y tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>Star Wars - Fan Page</title>
+    
+    <!-- Conexión con la hoja de estilos CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- ============================================ -->
+    <!-- ENCABEZADO DE LA PÁGINA -->
+    <!-- ============================================ -->
+    <header>
+        <!-- Título principal -->
+        <h1>⭐ STAR WARS ⭐</h1>
+        
+        <!-- Frase icónica de Star Wars -->
+        <p class="subtitulo">Una galaxia muy, muy lejana...</p>
+        
+        <!-- Menú de navegación con enlaces a cada sección -->
+        <nav>
+            <!-- Cada enlace lleva a una sección específica usando # -->
+            <a href="#inicio">Inicio</a>
+            <a href="#personajes">Personajes</a>
+            <a href="#episodios">Episodios</a>
+            <a href="#contacto">Únete</a>
+        </nav>
+    </header>
+
+    <!-- ============================================ -->
+    <!-- CONTENIDO PRINCIPAL -->
+    <!-- ============================================ -->
+    <main>
+        
+        <!-- ============================================ -->
+        <!-- SECCIÓN 1: INICIO - Presentación de la saga -->
+        <!-- ============================================ -->
+        <section id="inicio">
+            <h2>Bienvenidos a la Saga</h2>
+            
+            <!-- Banner con la descripción principal -->
+            <div class="intro-banner">
+                <p class="opening-crawl">
+                    Star Wars es una saga épica de ciencia ficción creada por George Lucas en 1977. 
+                    Ambientada en una galaxia ficticia, narra la eterna lucha entre el bien y el mal, 
+                    representada por los Jedi y los Sith. Con nueve películas principales, series, 
+                    libros y videojuegos, Star Wars se ha convertido en un fenómeno cultural mundial.
+                </p>
+            </div>
+            
+            <!-- Tres cajitas con datos importantes de la saga -->
+            <div class="datos-saga">
+                <!-- Cajita 1: Año de inicio -->
+                <div class="dato">
+                    <h3>📅 Año de inicio</h3>
+                    <p>1977</p>
+                </div>
+                
+                <!-- Cajita 2: Cantidad de películas -->
+                <div class="dato">
+                    <h3>🎬 Películas</h3>
+                    <p>9 películas principales</p>
+                </div>
+                
+                <!-- Cajita 3: Creador -->
+                <div class="dato">
+                    <h3>🌍 Creador</h3>
+                    <p>George Lucas</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- SECCIÓN 2: PERSONAJES - Héroes y villanos -->
+        <!-- ============================================ -->
+        <section id="personajes">
+            <h2>Personajes Legendarios</h2>
+            
+            <!-- Contenedor grid para organizar las tarjetas de personajes -->
+            <div class="personajes-grid">
+                
+                <!-- PERSONAJE 1: Luke Skywalker -->
+                <div class="personaje">
+                    <!-- Contenedor de la imagen con borde amarillo -->
+                    <div class="personaje-imagen">
+                        <img src="imagenes/luke.jpg" alt="Luke Skywalker">
+                    </div>
+                    <!-- Nombre del personaje -->
+                    <h3>Luke Skywalker</h3>
+                    <!-- Rol del personaje -->
+                    <p class="rol">Jedi Knight</p>
+                    <!-- Descripción del personaje -->
+                    <p>El granjero de Tatooine que se convirtió en el último Jedi. Hijo de Anakin Skywalker, 
+                    Luke fue entrenado por Obi-Wan Kenobi y Yoda para derrotar al Imperio.</p>
+                </div>
+
+                <!-- PERSONAJE 2: Darth Vader -->
+                <div class="personaje">
+                    <div class="personaje-imagen">
+                        <img src="imagenes/vader.jpg" alt="Darth Vader">
+                    </div>
+                    <h3>Darth Vader</h3>
+                    <p class="rol">Señor Sith</p>
+                    <p>Antes conocido como Anakin Skywalker, el Elegido que cayó al Lado Oscuro. 
+                    Uno de los villanos más icónicos del cine.</p>
+                </div>
+
+                <!-- PERSONAJE 3: Princesa Leia -->
+                <div class="personaje">
+                    <div class="personaje-imagen">
+                        <img src="imagenes/leia.jpg" alt="Princesa Leia">
+                    </div>
+                    <h3>Princesa Leia Organa</h3>
+                    <p class="rol">Líder de la Rebelión</p>
+                    <p>Princesa de Alderaan y líder de la Alianza Rebelde. Hermana gemela de Luke, 
+                    valiente, inteligente y símbolo de la resistencia.</p>
+                </div>
+
+                <!-- PERSONAJE 4: Maestro Yoda -->
+                <div class="personaje">
+                    <div class="personaje-imagen">
+                        <img src="imagenes/yoda.jpg" alt="Maestro Yoda">
+                    </div>
+                    <h3>Maestro Yoda</h3>
+                    <p class="rol">Gran Maestro Jedi</p>
+                    <p>El Jedi más sabio y poderoso de la Orden. Con más de 900 años de edad, 
+                    entrenó a generaciones de Jedi.</p>
+                </div>
+
+                <!-- PERSONAJE 5: Han Solo -->
+                <div class="personaje">
+                    <div class="personaje-imagen">
+                        <img src="imagenes/han.jpg" alt="Han Solo">
+                    </div>
+                    <h3>Han Solo</h3>
+                    <p class="rol">Contrabandista</p>
+                    <p>Capitán del Halcón Milenario y contrabandista convertido en héroe rebelde. 
+                    Junto a Chewbacca, se unió a la lucha contra el Imperio.</p>
+                </div>
+
+                <!-- PERSONAJE 6: Rey -->
+                <div class="personaje">
+                    <div class="personaje-imagen">
+                        <img src="imagenes/rey.jpg" alt="Rey">
+                    </div>
+                    <h3>Rey</h3>
+                    <p class="rol">Última Jedi</p>
+                    <p>Chatarrera de Jakku que descubrió su conexión con la Fuerza. 
+                    Última esperanza de los Jedi.</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- SECCIÓN 3: EPISODIOS - Las 9 películas -->
+        <!-- ============================================ -->
+        <section id="episodios">
+            <h2>La Saga Skywalker</h2>
+            
+            <!-- TRILOGÍA ORIGINAL (1977-1983) -->
+            <div class="trilogia">
+                <h3>🎬 Trilogía Original (1977-1983)</h3>
+                <div class="episodios-lista">
+                    
+                    <!-- Episodio IV -->
+                    <div class="episodio">
+                        <h4>Episodio IV: Una Nueva Esperanza (1977)</h4>
+                        <p>Luke Skywalker se une a la Rebelión para destruir la Estrella de la Muerte 
+                        y rescatar a la Princesa Leia de las garras de Darth Vader.</p>
+                    </div>
+                    
+                    <!-- Episodio V -->
+                    <div class="episodio">
+                        <h4>Episodio V: El Imperio Contraataca (1980)</h4>
+                        <p>Luke entrena con Yoda mientras el Imperio persigue a la Rebelión. 
+                        Revelación impactante sobre la verdadera identidad de Darth Vader.</p>
+                    </div>
+                    
+                    <!-- Episodio VI -->
+                    <div class="episodio">
+                        <h4>Episodio VI: El Retorno del Jedi (1983)</h4>
+                        <p>Batalla final entre la Rebelión y el Imperio. Luke enfrenta a Vader 
+                        y al Emperador en un intento de redimir a su padre.</p>
+                    </div>
+                    
+                </div>
+            </div>
+
+            <!-- TRILOGÍA DE PRECUELAS (1999-2005) -->
+            <div class="trilogia">
+                <h3>🎬 Trilogía de Precuelas (1999-2005)</h3>
+                <div class="episodios-lista">
+                    
+                    <!-- Episodio I -->
+                    <div class="episodio">
+                        <h4>Episodio I: La Amenaza Fantasma (1999)</h4>
+                        <p>Qui-Gon Jinn descubre a Anakin Skywalker, un niño con un poder 
+                        extraordinario en la Fuerza que podría ser el Elegido.</p>
+                    </div>
+                    
+                    <!-- Episodio II -->
+                    <div class="episodio">
+                        <h4>Episodio II: El Ataque de los Clones (2002)</h4>
+                        <p>Anakin, ahora Padawan, protege a Padmé Amidala mientras la República 
+                        enfrenta una crisis que desencadenará las Guerras Clon.</p>
+                    </div>
+                    
+                    <!-- Episodio III -->
+                    <div class="episodio">
+                        <h4>Episodio III: La Venganza de los Sith (2005)</h4>
+                        <p>Anakin Skywalker cae al Lado Oscuro y se convierte en Darth Vader. 
+                        La caída de la República Jedi y el nacimiento del Imperio.</p>
+                    </div>
+                    
+                </div>
+            </div>
+
+            <!-- TRILOGÍA DE SECUELAS (2015-2019) -->
+            <div class="trilogia">
+                <h3>🎬 Trilogía de Secuelas (2015-2019)</h3>
+                <div class="episodios-lista">
+                    
+                    <!-- Episodio VII -->
+                    <div class="episodio">
+                        <h4>Episodio VII: El Despertar de la Fuerza (2015)</h4>
+                        <p>30 años después del Imperio, surge la Primera Orden. Rey descubre 
+                        sus habilidades con la Fuerza y busca a Luke Skywalker.</p>
+                    </div>
+                    
+                    <!-- Episodio VIII -->
+                    <div class="episodio">
+                        <h4>Episodio VIII: Los Últimos Jedi (2017)</h4>
+                        <p>Rey entrena con Luke mientras la Resistencia huye de la Primera Orden. 
+                        Conexión inesperada entre Rey y Kylo Ren.</p>
+                    </div>
+                    
+                    <!-- Episodio IX -->
+                    <div class="episodio">
+                        <h4>Episodio IX: El Ascenso de Skywalker (2019)</h4>
+                        <p>Batalla final contra el Emperador Palpatine resucitado. 
+                        Rey debe elegir su destino y el futuro de la galaxia.</p>
+                    </div>
+                    
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- ============================================ -->
+        <!-- SECCIÓN 4: CONTACTO - Formulario para fans -->
+        <!-- ============================================ -->
+        <section id="contacto">
+            <h2>Únete a la Resistencia</h2>
+            <p class="contacto-intro">¿Eres fan de Star Wars? ¡Déjanos tu mensaje y únete a nuestra comunidad!</p>
+            
+            <!-- Formulario de contacto -->
+            <form>
+                <!-- Campo de nombre -->
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Luke Skywalker" required>
+
+                <!-- Campo de email -->
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="jedi@rebellion.com" required>
+
+                <!-- Campo de personaje favorito -->
+                <label for="personaje">Personaje Favorito:</label>
+                <input type="text" id="personaje" name="personaje" placeholder="¿Quién es tu favorito?">
+
+                <!-- Campo de mensaje largo -->
+                <label for="mensaje">Tu Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Comparte tu amor por Star Wars..."></textarea>
+
+                <!-- Botón de envío -->
+                <button type="submit">🚀 Enviar Mensaje</button>
+            </form>
+        </section>
+        
+    </main>
+
+    <!-- ============================================ -->
+    <!-- PIE DE PÁGINA -->
+    <!-- ============================================ -->
+    <footer>
+        <!-- Frase icónica -->
+        <p class="footer-title">⭐ MAY THE FORCE BE WITH YOU ⭐</p>
+        <!-- Información de copyright -->
+        <p>&copy; 2025 Star Wars Fan Page - Creado por [Tu Nombre]</p>
+        <!-- Disclaimer legal -->
+        <p>Este es un sitio no oficial con fines educativos. Star Wars © Lucasfilm Ltd.</p>
+    </footer>
+
+    <!-- ============================================ -->
+    <!-- BOTÓN FLOTANTE para volver arriba -->
+    <!-- ============================================ -->
+    <!-- Este botón se mantiene fijo en la esquina inferior derecha -->
+    <a href="#" class="scroll-top" title="Volver arriba">⬆️</a>
+
+</body>
+</html>

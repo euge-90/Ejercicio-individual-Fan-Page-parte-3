@@ -1,0 +1,1019 @@
+/* ================================================
+   IMPORTACIÓN DE FUENTES DESDE GOOGLE FONTS
+   ================================================ */
+
+/* Traigo dos fuentes desde Google:
+   - Orbitron: fuente futurista para títulos
+   - Roboto: fuente moderna para textos normales */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap');
+
+
+/* ================================================
+   RESETEO DE ESTILOS POR DEFECTO
+   ================================================ */
+
+/* El asterisco (*) selecciona TODOS los elementos de la página */
+* {
+    margin: 0;              /* Quita los márgenes que vienen por defecto */
+    padding: 0;             /* Quita los espacios internos por defecto */
+    box-sizing: border-box; /* Hace que el ancho incluya borde y padding */
+}
+
+
+/* ================================================
+   ESTILOS GENERALES DEL BODY (toda la página)
+   ================================================ */
+
+body {
+    /* Fuente principal para todo el texto */
+    font-family: 'Roboto', sans-serif;
+    
+    /* Fondo negro como el espacio */
+    background-color: #000000;
+    
+    /* Creo un efecto de estrellas en el fondo usando gradientes radiales */
+    /* Son como círculos pequeños que parecen estrellas */
+    background-image: 
+        radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px),
+        radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px),
+        radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 40px);
+    
+    /* Tamaño de cada patrón de estrellas */
+    background-size: 550px 550px, 350px 350px, 250px 250px;
+    
+    /* Posición de cada capa de estrellas */
+    background-position: 0 0, 40px 60px, 130px 270px;
+    
+    /* Color del texto en blanco */
+    color: #ffffff;
+    
+    /* Espacio entre líneas de texto (1.6 veces el tamaño de la fuente) */
+    line-height: 1.6;
+}
+
+
+/* ================================================
+   ESTILOS DEL ENCABEZADO (header)
+   ================================================ */
+
+header {
+    /* Degradado de color: va de gris oscuro a negro en diagonal */
+    background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+    
+    /* Espacio interno: 40px arriba y abajo, 20px a los lados */
+    padding: 40px 20px;
+    
+    /* Centra todo el texto */
+    text-align: center;
+    
+    /* Línea amarilla de 3px en la parte de abajo */
+    border-bottom: 3px solid #FFE81F;
+    
+    /* Sombra brillante amarilla debajo del header */
+    box-shadow: 0 4px 20px rgba(255, 232, 31, 0.3);
+}
+
+
+/* ================================================
+   TÍTULO PRINCIPAL (h1)
+   ================================================ */
+
+header h1 {
+    /* Uso la fuente futurista Orbitron */
+    font-family: 'Orbitron', sans-serif;
+    
+    /* Tamaño de fuente muy grande */
+    font-size: 72px;
+    
+    /* Grosor de la fuente (900 es el máximo, súper grueso) */
+    font-weight: 900;
+    
+    /* Color amarillo oficial de Star Wars */
+    color: #FFE81F;
+    
+    /* Sombras múltiples para crear efecto de brillo/neón */
+    text-shadow: 
+        0 0 10px #FFE81F,                 /* Brillo cercano */
+        0 0 20px #FFE81F,                 /* Brillo medio */
+        0 0 30px #FFE81F,                 /* Brillo lejano */
+        4px 4px 8px rgba(0, 0, 0, 0.8);   /* Sombra oscura para profundidad */
+    
+    /* Espacio entre letras */
+    letter-spacing: 8px;
+    
+    /* Espacio de 10px debajo del título */
+    margin-bottom: 10px;
+    
+    /* Activo la animación llamada "glow" que dura 2 segundos */
+    /* "infinite" hace que se repita para siempre */
+    /* "alternate" hace que vaya y vuelva */
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+
+/* ================================================
+   ANIMACIÓN DE BRILLO para el título
+   ================================================ */
+
+/* Defino la animación llamada "glow" */
+@keyframes glow {
+    /* Estado inicial: menos brillo */
+    from {
+        text-shadow: 
+            0 0 10px #FFE81F,
+            0 0 20px #FFE81F,
+            0 0 30px #FFE81F,
+            4px 4px 8px rgba(0, 0, 0, 0.8);
+    }
+    /* Estado final: más brillo */
+    to {
+        text-shadow: 
+            0 0 20px #FFE81F,
+            0 0 30px #FFE81F,
+            0 0 40px #FFE81F,
+            4px 4px 8px rgba(0, 0, 0, 0.8);
+    }
+}
+
+
+/* ================================================
+   SUBTÍTULO del header
+   ================================================ */
+
+.subtitulo {
+    /* Uso la fuente futurista */
+    font-family: 'Orbitron', sans-serif;
+    
+    /* Tamaño mediano */
+    font-size: 20px;
+    
+    /* Color gris claro */
+    color: #cccccc;
+    
+    /* Texto en cursiva */
+    font-style: italic;
+    
+    /* Espacio de 25px debajo */
+    margin-bottom: 25px;
+    
+    /* Espacio entre letras */
+    letter-spacing: 2px;
+}
+
+
+/* ================================================
+   MENÚ DE NAVEGACIÓN (nav)
+   ================================================ */
+
+nav {
+    /* Espacio de 20px arriba del menú */
+    margin-top: 20px;
+    
+    /* Activo Flexbox para organizar los enlaces */
+    display: flex;
+    
+    /* Centra los elementos horizontalmente */
+    justify-content: center;
+    
+    /* Espacio de 10px entre cada enlace */
+    gap: 10px;
+    
+    /* Si no caben, bajan a la siguiente línea */
+    flex-wrap: wrap;
+}
+
+/* Estilos para cada enlace del menú */
+nav a {
+    /* Texto blanco */
+    color: #ffffff;
+    
+    /* Quito el subrayado típico de los enlaces */
+    text-decoration: none;
+    
+    /* Espacio a los lados de cada enlace */
+    margin: 0 20px;
+    
+    /* Tamaño de fuente */
+    font-size: 18px;
+    
+    /* Texto en negrita */
+    font-weight: bold;
+    
+    /* Fuente futurista */
+    font-family: 'Orbitron', sans-serif;
+    
+    /* Espacio interno: 10px arriba/abajo, 20px izq/der */
+    padding: 10px 20px;
+    
+    /* Borde amarillo de 2px */
+    border: 2px solid #FFE81F;
+    
+    /* Esquinas redondeadas de 5px */
+    border-radius: 5px;
+    
+    /* Transición suave de 0.3 segundos para todos los cambios */
+    transition: all 0.3s;
+    
+    /* Para que el padding funcione bien */
+    display: inline-block;
+}
+
+/* Efecto cuando paso el mouse sobre un enlace */
+nav a:hover {
+    /* Fondo amarillo */
+    background-color: #FFE81F;
+    
+    /* Texto negro */
+    color: #000000;
+    
+    /* Muevo el botón 3px hacia arriba */
+    transform: translateY(-3px);
+    
+    /* Sombra amarilla brillante */
+    box-shadow: 0 5px 15px rgba(255, 232, 31, 0.4);
+}
+
+
+/* ================================================
+   ESTILOS GENERALES de las SECCIONES
+   ================================================ */
+
+section {
+    /* Ancho máximo de 1200px (no se estira más) */
+    max-width: 1200px;
+    
+    /* 60px arriba/abajo, "auto" centra horizontalmente */
+    margin: 60px auto;
+    
+    /* Espacio interno */
+    padding: 40px 20px;
+}
+
+/* Todos los títulos h2 dentro de secciones */
+section h2 {
+    /* Fuente futurista */
+    font-family: 'Orbitron', sans-serif;
+    
+    /* Tamaño grande */
+    font-size: 48px;
+    
+    /* Color amarillo */
+    color: #FFE81F;
+    
+    /* Espacio de 40px debajo */
+    margin-bottom: 40px;
+    
+    /* Texto centrado */
+    text-align: center;
+    
+    /* Espacio entre letras */
+    letter-spacing: 3px;
+    
+    /* Sombra para dar profundidad */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+
+/* ================================================
+   SECCIÓN DE INICIO - Banner y datos
+   ================================================ */
+
+/* Banner con la descripción principal */
+.intro-banner {
+    /* Degradado de gris oscuro a gris medio */
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    
+    /* Espacio interno de 40px */
+    padding: 40px;
+    
+    /* Esquinas muy redondeadas */
+    border-radius: 15px;
+    
+    /* Borde amarillo de 2px */
+    border: 2px solid #FFE81F;
+    
+    /* Espacio de 40px debajo */
+    margin-bottom: 40px;
+    
+    /* Sombra amarilla suave */
+    box-shadow: 0 0 30px rgba(255, 232, 31, 0.2);
+}
+
+/* Texto del "opening crawl" */
+.opening-crawl {
+    /* Tamaño de fuente */
+    font-size: 20px;
+    
+    /* Espacio entre líneas */
+    line-height: 1.8;
+    
+    /* Texto centrado */
+    text-align: center;
+    
+    /* Color blanco casi puro */
+    color: #f0f0f0;
+}
+
+
+/* ================================================
+   CAJITAS DE DATOS (año, películas, creador)
+   ================================================ */
+
+/* Contenedor de las 3 cajitas */
+.datos-saga {
+    /* Activo Flexbox */
+    display: flex;
+    
+    /* Distribuyo espacio uniformemente */
+    justify-content: space-around;
+    
+    /* Si no caben, bajan a la siguiente línea */
+    flex-wrap: wrap;
+    
+    /* Espacio de 40px arriba */
+    margin-top: 40px;
+}
+
+/* Cada cajita individual */
+.dato {
+    /* Degradado inverso */
+    background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+    
+    /* Espacio interno */
+    padding: 30px;
+    
+    /* Esquinas redondeadas */
+    border-radius: 10px;
+    
+    /* Borde gris medio */
+    border: 2px solid #4a4a4a;
+    
+    /* Todo centrado */
+    text-align: center;
+    
+    /* Ancho fijo de 280px */
+    width: 280px;
+    
+    /* Margen alrededor */
+    margin: 15px;
+    
+    /* Transiciones suaves */
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+/* Efecto hover en las cajitas */
+.dato:hover {
+    /* Muevo la cajita 5px hacia arriba */
+    transform: translateY(-5px);
+    
+    /* Cambio el borde a amarillo */
+    border-color: #FFE81F;
+}
+
+/* Títulos dentro de las cajitas */
+.dato h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 24px;
+    color: #FFE81F;
+    margin-bottom: 15px;
+}
+
+/* Texto dentro de las cajitas */
+.dato p {
+    font-size: 18px;
+    color: #cccccc;
+}
+
+
+/* ================================================
+   SECCIÓN DE PERSONAJES
+   ================================================ */
+
+/* Contenedor grid para las tarjetas */
+.personajes-grid {
+    /* Activo CSS Grid (sistema de cuadrícula) */
+    display: grid;
+    
+    /* Crea columnas automáticas: mínimo 300px, máximo una fracción del espacio */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    
+    /* Espacio de 30px entre tarjetas */
+    gap: 30px;
+    
+    /* Espacio arriba */
+    margin-top: 40px;
+}
+
+/* Cada tarjeta de personaje */
+.personaje {
+    /* Degradado de fondo */
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    
+    /* Espacio interno */
+    padding: 25px;
+    
+    /* Esquinas redondeadas */
+    border-radius: 15px;
+    
+    /* Todo centrado */
+    text-align: center;
+    
+    /* Borde gris */
+    border: 2px solid #4a4a4a;
+    
+    /* Transiciones suaves */
+    transition: all 0.3s;
+}
+
+/* Efecto hover en la tarjeta completa */
+.personaje:hover {
+    /* Sube 10px */
+    transform: translateY(-10px);
+    
+    /* Borde amarillo */
+    border-color: #FFE81F;
+    
+    /* Sombra amarilla brillante */
+    box-shadow: 0 10px 30px rgba(255, 232, 31, 0.3);
+}
+
+/* Contenedor de la imagen */
+.personaje-imagen {
+    /* Ancho completo */
+    width: 100%;
+    
+    /* Altura fija */
+    height: 350px;
+    
+    /* Oculta lo que sobresale */
+    overflow: hidden;
+    
+    /* Esquinas redondeadas */
+    border-radius: 10px;
+    
+    /* Espacio debajo */
+    margin-bottom: 20px;
+    
+    /* Borde amarillo de 3px */
+    border: 3px solid #FFE81F;
+    
+    /* Sombra amarilla */
+    box-shadow: 0 0 20px rgba(255, 232, 31, 0.3);
+}
+
+/* La imagen en sí */
+.personaje-imagen img {
+    /* Ocupa todo el espacio */
+    width: 100%;
+    height: 100%;
+    
+    /* Recorta la imagen sin deformarla */
+    object-fit: cover;
+    
+    /* Transición suave para el zoom */
+    transition: transform 0.5s;
+}
+
+/* Efecto zoom cuando paso el mouse sobre la tarjeta */
+.personaje:hover .personaje-imagen img {
+    /* Agrando la imagen 10% */
+    transform: scale(1.1);
+}
+
+/* Nombre del personaje */
+.personaje h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 26px;
+    color: #FFE81F;
+    margin: 15px 0 10px 0;
+}
+
+/* Rol del personaje (ej: "Jedi Knight") */
+.rol {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    color: #888888;
+    text-transform: uppercase;  /* Todo en MAYÚSCULAS */
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+/* Descripción del personaje (excluyendo .rol) */
+.personaje p:not(.rol) {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #cccccc;
+}
+
+
+/* ================================================
+   SECCIÓN DE EPISODIOS
+   ================================================ */
+
+/* Cada bloque de trilogía */
+.trilogia {
+    /* Degradado de fondo */
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    
+    /* Espacio arriba y abajo */
+    margin: 40px 0;
+    
+    /* Espacio interno */
+    padding: 30px;
+    
+    /* Línea amarilla gruesa a la izquierda */
+    border-left: 5px solid #FFE81F;
+    
+    /* Esquinas redondeadas */
+    border-radius: 10px;
+    
+    /* Sombra oscura */
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Título de cada trilogía */
+.trilogia h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 32px;
+    color: #FFE81F;
+    margin-bottom: 25px;
+}
+
+/* Contenedor de episodios */
+.episodios-lista {
+    /* Flexbox en columna */
+    display: flex;
+    flex-direction: column;
+    
+    /* Espacio entre episodios */
+    gap: 20px;
+}
+
+/* Cada episodio individual */
+.episodio {
+    /* Fondo gris medio */
+    background-color: #2a2a2a;
+    
+    /* Espacio interno */
+    padding: 20px;
+    
+    /* Esquinas redondeadas */
+    border-radius: 8px;
+    
+    /* Borde gris sutil */
+    border: 1px solid #4a4a4a;
+    
+    /* Transición suave */
+    transition: all 0.3s;
+}
+
+/* Efecto hover en cada episodio */
+.episodio:hover {
+    /* Fondo un poco más claro */
+    background-color: #3a3a3a;
+    
+    /* Borde amarillo */
+    border-color: #FFE81F;
+    
+    /* Se mueve 10px a la derecha */
+    transform: translateX(10px);
+}
+
+/* Título de cada episodio */
+.episodio h4 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+    color: #FFE81F;
+    margin-bottom: 10px;
+}
+
+/* Descripción de cada episodio */
+.episodio p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #cccccc;
+}
+
+
+/* ================================================
+   FORMULARIO DE CONTACTO
+   ================================================ */
+
+/* Texto introductorio del formulario */
+.contacto-intro {
+    text-align: center;
+    font-size: 18px;
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+/* El formulario completo */
+form {
+    /* Degradado de fondo */
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    
+    /* Espacio interno */
+    padding: 40px;
+    
+    /* Esquinas redondeadas */
+    border-radius: 15px;
+    
+    /* Ancho máximo */
+    max-width: 700px;
+    
+    /* Centrado horizontal */
+    margin: 0 auto;
+    
+    /* Borde amarillo */
+    border: 2px solid #FFE81F;
+    
+    /* Sombra amarilla */
+    box-shadow: 0 0 30px rgba(255, 232, 31, 0.2);
+}
+
+/* Etiquetas (labels) del formulario */
+label {
+    /* Cada label en su propia línea */
+    display: block;
+    
+    /* Márgenes */
+    margin: 20px 0 8px 0;
+    
+    /* Texto en negrita */
+    font-weight: bold;
+    
+    /* Fuente futurista */
+    font-family: 'Orbitron', sans-serif;
+    
+    /* Color amarillo */
+    color: #FFE81F;
+    
+    /* Tamaño */
+    font-size: 16px;
+    
+    /* Espacio entre letras */
+    letter-spacing: 1px;
+}
+
+/* Campos de entrada (inputs y textarea) */
+input, textarea {
+    /* Ancho completo */
+    width: 100%;
+    
+    /* Espacio interno */
+    padding: 15px;
+    
+    /* Borde gris */
+    border: 2px solid #4a4a4a;
+    
+    /* Esquinas redondeadas */
+    border-radius: 8px;
+    
+    /* Fondo negro */
+    background-color: #000000;
+    
+    /* Texto blanco */
+    color: #ffffff;
+    
+    /* Tamaño de fuente */
+    font-size: 16px;
+    
+    /* Fuente Roboto */
+    font-family: 'Roboto', sans-serif;
+    
+    /* Transición suave para el borde */
+    transition: border-color 0.3s;
+}
+
+/* Efecto al hacer clic en un campo (focus) */
+input:focus, textarea:focus {
+    /* Quito el borde azul por defecto */
+    outline: none;
+    
+    /* Borde amarillo */
+    border-color: #FFE81F;
+    
+    /* Sombra amarilla */
+    box-shadow: 0 0 15px rgba(255, 232, 31, 0.3);
+}
+
+/* Área de texto (textarea) específicamente */
+textarea {
+    /* Altura */
+    height: 150px;
+    
+    /* Solo se puede redimensionar verticalmente */
+    resize: vertical;
+}
+
+
+/* ================================================
+   BOTÓN DE ENVÍO
+   ================================================ */
+
+button {
+    /* Degradado amarillo */
+    background: linear-gradient(135deg, #FFE81F 0%, #d4bc1f 100%);
+    
+    /* Texto negro */
+    color: #000000;
+    
+    /* Espacio interno grande */
+    padding: 18px 40px;
+    
+    /* Sin borde */
+    border: none;
+    
+    /* Esquinas redondeadas */
+    border-radius: 8px;
+    
+    /* Tamaño grande */
+    font-size: 20px;
+    
+    /* Negrita */
+    font-weight: bold;
+    
+    /* Fuente futurista */
+    font-family: 'Orbitron', sans-serif;
+    
+    /* Cursor de manita */
+    cursor: pointer;
+    
+    /* Espacio arriba */
+    margin-top: 20px;
+    
+    /* Ancho completo */
+    width: 100%;
+    
+    /* Transición suave */
+    transition: all 0.3s;
+    
+    /* Todo en MAYÚSCULAS */
+    text-transform: uppercase;
+    
+    /* Espacio entre letras */
+    letter-spacing: 2px;
+}
+
+/* Efecto hover en el botón */
+button:hover {
+    /* Degradado inverso */
+    background: linear-gradient(135deg, #d4bc1f 0%, #FFE81F 100%);
+    
+    /* Sube 3px */
+    transform: translateY(-3px);
+    
+    /* Sombra brillante */
+    box-shadow: 0 10px 25px rgba(255, 232, 31, 0.4);
+}
+
+
+/* ================================================
+   FOOTER (pie de página)
+   ================================================ */
+
+footer {
+    /* Degradado azul/morado oscuro (DIFERENTE al resto) */
+    background: linear-gradient(135deg, #0d0d2b 0%, #1a0033 100%);
+    
+    /* Todo centrado */
+    text-align: center;
+    
+    /* Espacio interno */
+    padding: 40px 20px;
+    
+    /* Gran espacio arriba */
+    margin-top: 80px;
+    
+    /* Línea amarilla arriba */
+    border-top: 3px solid #FFE81F;
+}
+
+/* Título del footer */
+.footer-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 24px;
+    color: #FFE81F;
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+}
+
+/* Párrafos del footer */
+footer p {
+    margin: 8px 0;
+    color: #cccccc;
+    font-size: 14px;
+}
+
+
+/* ================================================
+   BOTÓN FLOTANTE (position: fixed)
+   ================================================ */
+
+/* Este botón se mantiene fijo en la esquina mientras haces scroll */
+.scroll-top {
+    /* POSITION FIXED: se queda fijo en la pantalla */
+    position: fixed;
+    
+    /* 30px desde abajo */
+    bottom: 30px;
+    
+    /* 30px desde la derecha */
+    right: 30px;
+    
+    /* Ancho del círculo */
+    width: 60px;
+    
+    /* Alto del círculo */
+    height: 60px;
+    
+    /* Degradado amarillo */
+    background: linear-gradient(135deg, #FFE81F 0%, #d4bc1f 100%);
+    
+    /* Borde negro */
+    border: 3px solid #000000;
+    
+    /* Hace el botón completamente circular */
+    border-radius: 50%;
+    
+    /* Flexbox para centrar el contenido */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    /* Cursor de manita */
+    cursor: pointer;
+    
+    /* Sombra amarilla */
+    box-shadow: 0 4px 15px rgba(255, 232, 31, 0.5);
+    
+    /* Transición suave */
+    transition: all 0.3s;
+    
+    /* Asegura que esté por encima de todo */
+    z-index: 1000;
+    
+    /* Tamaño del emoji */
+    font-size: 24px;
+    
+    /* Color del emoji */
+    color: #000000;
+    
+    /* Sin subrayado */
+    text-decoration: none;
+}
+
+/* Efecto hover en el botón flotante */
+.scroll-top:hover {
+    /* Sube 5px */
+    transform: translateY(-5px);
+    
+    /* Sombra más brillante */
+    box-shadow: 0 8px 20px rgba(255, 232, 31, 0.7);
+    
+    /* Degradado inverso */
+    background: linear-gradient(135deg, #d4bc1f 0%, #FFE81F 100%);
+}
+
+
+/* ================================================
+   RESPONSIVE - TABLET (769px a 1024px)
+   ================================================ */
+
+/* Estos estilos se aplican solo en tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    /* Título más pequeño */
+    header h1 {
+        font-size: 56px;
+    }
+    
+    /* Menos espacio en secciones */
+    section {
+        padding: 30px 15px;
+    }
+    
+    /* Subtítulos más pequeños */
+    section h2 {
+        font-size: 40px;
+    }
+    
+    /* Grid de personajes en 2 columnas */
+    .personajes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Centra las cajitas de datos */
+    .datos-saga {
+        justify-content: center;
+    }
+    
+    /* Cajitas un poco más pequeñas */
+    .dato {
+        width: 250px;
+    }
+}
+
+
+/* ================================================
+   RESPONSIVE - MÓVIL (hasta 768px)
+   ================================================ */
+
+/* Estos estilos se aplican en celulares y tablets pequeñas */
+@media (max-width: 768px) {
+    /* Título mucho más pequeño */
+    header h1 {
+        font-size: 42px;
+        letter-spacing: 4px;
+    }
+    
+    /* Subtítulo más pequeño */
+    .subtitulo {
+        font-size: 16px;
+    }
+    
+    /* MENÚ EN VERTICAL (requisito importante) */
+    nav {
+        /* Cambio a columna en vez de fila */
+        flex-direction: column;
+        
+        /* Centro los elementos */
+        align-items: center;
+    }
+    
+    /* Cada enlace del menú ocupa todo el ancho */
+    nav a {
+        display: block;
+        margin: 10px auto;
+        max-width: 200px;
+        width: 100%;
+    }
+    
+    /* Grid de personajes en 1 sola columna */
+    .personajes-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Títulos h2 más pequeños */
+    section h2 {
+        font-size: 36px;
+    }
+    
+    /* Cajitas de datos más pequeñas */
+    .dato {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    /* Formulario más compacto */
+    form {
+        padding: 25px;
+    }
+    
+    /* Imágenes de personajes más bajas */
+    .personaje-imagen {
+        height: 280px;
+    }
+    
+    /* Título del footer más pequeño */
+    .footer-title {
+        font-size: 20px;
+    }
+    
+    /* Botón flotante más pequeño */
+    .scroll-top {
+        width: 50px;
+        height: 50px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 20px;
+    }
+}
+
+
+/* ================================================
+   RESPONSIVE - MÓVILES MUY PEQUEÑOS (hasta 480px)
+   ================================================ */
+
+/* Para celulares muy pequeños */
+@media (max-width: 480px) {
+    /* Título aún más pequeño */
+    header h1 {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+    
+    /* Subtítulos más pequeños */
+    section h2 {
+        font-size: 28px;
+    }
+    
+    /* Nombres de personajes más pequeños */
+    .personaje h3 {
+        font-size: 22px;
+    }
+    
+    /* Texto introductorio más pequeño */
+    .opening-crawl {
+        font-size: 16px;
+    }
+}
